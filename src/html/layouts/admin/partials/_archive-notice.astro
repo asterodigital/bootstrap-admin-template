@@ -1,0 +1,49 @@
+<aside id="archive-notice" aria-label="Project status" dir="ltr" hidden>
+  <span>Astero Admin is no longer maintained.</span>
+  <a href="https://github.com/strapcn/ui">
+    Use strapcn instead <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+  </a>
+</aside>
+
+<script is:inline>
+  // Keep the announcement off sites built from downloaded copies of the template.
+  if (location.hostname === 'astero-admin.asterodigital.com') {
+    document.getElementById('archive-notice').hidden = false
+  }
+</script>
+
+<style>
+  #archive-notice:not([hidden]) {
+    position: sticky;
+    top: 0;
+    z-index: 998; /* Keep the mobile sidebar and its overlay above the notice. */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0 0.75rem;
+    margin-inline: -0.5rem;
+    padding: 0.5rem 0.75rem;
+    background: #191634;
+    color: #fff;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  #archive-notice a {
+    color: #88f4d6;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  #archive-notice a:hover,
+  #archive-notice a:focus-visible {
+    color: #fff;
+  }
+
+  :global(html:has(#archive-notice:not([hidden]))) {
+    scroll-padding-top: 4rem;
+  }
+</style>

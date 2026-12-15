@@ -1,6 +1,13 @@
 # AsteroAdmin
 
-A responsive open source admin dashboard and control panel built with Bootstrap 5 and Astro.
+> [!IMPORTANT]
+> **AsteroAdmin is archived and no longer maintained.** For new dashboards, we recommend [**strapcn**](https://github.com/strapcn/ui).
+>
+> Start with the [strapcn admin dashboard](https://strapcn.com/preview/admin/default/) or [browse the template source](https://github.com/strapcn/ui/tree/main/examples/admin/default). You can also copy individual components into an HTML or PHP page using the [CDN guide](https://strapcn.com/guide/cdn/).
+>
+> strapcn is in beta and uses Bootstrap 6. If you’re moving from AsteroAdmin’s Bootstrap 5 and Astro setup, plan to adapt your markup and styles.
+
+AsteroAdmin is an open source dashboard built with Bootstrap 5 and Astro. The original demo and setup instructions remain available below for existing projects.
 
 [![AsteroAdmin Dashboard](https://raw.githubusercontent.com/asterodigital/bootstrap-admin-template/main/.github/images/feature-image.png)](https://astero-admin.asterodigital.com/pages/dashboard)
 
@@ -14,7 +21,7 @@ AsteroAdmin is a modern, responsive admin template designed to provide a solid f
 ## Key Features
 
 - ✨ **Built with Astro** - Modern static site generator for performance.
-- 🎨 **Bootstrap 5.3.3** - Latest version for a clean, professional look.
+- 🎨 **Bootstrap 5.3.3** - The foundation for the dashboard layout and components.
 - 📱 **Fully Responsive** - Works perfectly on all devices and screen sizes.
 - 🌙 **Light/Dark Mode** - Switch between light and dark themes easily.
 - 🚀 **Optimized Build System** - Uses ESBuild, LightningCSS, PostCSS for fast builds.
@@ -252,23 +259,13 @@ Installation is simple and comes with detailed instructions in the docs.
 
 - Initial release
 
-## Contributing
+## Maintenance and contributions
 
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+This repository is read-only. For new development, visit [strapcn on GitHub](https://github.com/strapcn/ui). Please use the [strapcn issue tracker](https://github.com/strapcn/ui/issues) only for issues with strapcn itself.
 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Support
-
-For support, please visit [https://asterodigital.com/bootstrap-admin-template](https://asterodigital.com/bootstrap-admin-template) or create an issue in the GitHub repository.
 
 ## Author
 

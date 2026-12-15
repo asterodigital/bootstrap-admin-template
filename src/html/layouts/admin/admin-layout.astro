@@ -1,6 +1,7 @@
 ---
 import Head from './partials/_head.astro'
 import TopNav from './partials/_topbar.astro'
+import ArchiveNotice from './partials/_archive-notice.astro'
 import Sidebar from './partials/_sidebar.astro'
 import Footer from './partials/_footer.astro'
 import Scripts from './partials/_scripts.astro'
@@ -47,6 +48,7 @@ const componentStatus = {
       <Sidebar currentPath={currentPath || Astro.url.pathname.substring(1)} />
       <!-- Main Content -->
       <main class="main-content px-2">
+        <ArchiveNotice />
         <TopNav />
         <!-- Page Content -->
         <div class="content-wrapper py-4">
